@@ -101,3 +101,13 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-11-28T07:05:25Z,cd6064f13df6535563afc8e17a396965,2026-12-04T18:10:00Z,Andrew Tabiti,Jack Massey,0.603526,box-blend-v1,0.558140,median
 2026-11-28T07:05:25Z,cee6fc0bf7eb013f5c0d993afcacf80c,2026-12-04T19:00:00Z,Jesse Hart,Zak Chelli,0.440538,box-blend-v1,0.435484,median
 2026-11-28T07:05:25Z,9b1dcce04470c40c5647966302e51a43,2026-12-13T05:00:00Z,Erislandy Lara,Tim Tszyu,0.497660,box-blend-v1,0.501409,median
+2026-11-29T07:05:38Z,cd6064f13df6535563afc8e17a396965,2026-12-04T18:10:00Z,Andrew Tabiti,Jack Massey,0.618438,box-blend-v1,0.573980,pinnacle
+2026-11-29T07:05:38Z,cee6fc0bf7eb013f5c0d993afcacf80c,2026-12-04T19:00:00Z,Jesse Hart,Zak Chelli,0.429473,box-blend-v1,0.424936,pinnacle
+2026-11-29T07:05:38Z,a0ae01d379bc40a7a0296ccf17e3ec7e,2026-12-05T21:00:00Z,Tiah Mai Ayton,Tori-Ellis Willetts,0.919026,box-blend-v1,0.900196,median
+2026-11-29T07:05:38Z,584e2c7af822b1c2501131dd941d5fdc,2026-12-05T22:00:00Z,Alexis Rocha,Conah Walker,0.680556,box-blend-v1,0.689599,median
+2026-11-29T07:05:38Z,9841c39a8e2ad46da8b9419fb39335f5,2026-12-06T01:00:00Z,Nikita Tszyu,Roberto Valenzuela Jr,0.910862,box-blend-v1,0.830063,median
+2026-11-29T07:05:38Z,1d72c387fbcd738b8ae53f7982e6535c,2026-12-06T04:00:00Z,David Benavidez,Michal Cieslak,0.924540,box-blend-v1,0.886214,median
+2026-11-29T07:05:38Z,c53310998e1048dc50950853f6ec3e78,2026-12-11T20:00:00Z,Deontay Wilder,Martin Bakole,0.362478,box-blend-v1,0.357664,median
+2026-11-29T07:05:38Z,0b629a238b2f333babea078766b9a4bb,2026-12-12T02:00:00Z,Anthony Joshua,Tyson Fury,0.430500,box-blend-v1,0.417085,pinnacle
+2026-11-29T07:05:38Z,9b1dcce04470c40c5647966302e51a43,2026-12-13T05:00:00Z,Erislandy Lara,Tim Tszyu,0.510912,box-blend-v1,0.515625,median
+2026-11-29T07:05:38Z,4453fea37e575796ab833b75f4c17a39,2026-12-20T03:00:00Z,Abel Ramos,Brian Norman Jr,0.073064,box-blend-v1,0.167656,median
