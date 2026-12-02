@@ -130,3 +130,7 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-02T07:10:27Z,9e18b9a69ffe1269022a6fa18c03b975,2026-12-04T20:00:00Z,Aaron Mckenna,Jevgenijs Aleksejevs,0.925638,box-blend-v1,0.912701,median
 2026-12-02T09:35:19Z,781ec0e603384a14d54ccaa6f5851015,2026-12-06T03:15:00Z,Brian Mendoza,Vergil Ortiz Jr,0.062182,box-blend-v1,0.081441,pinnacle
 2026-12-02T09:53:56Z,8e2c8bc9dbc6a4f3e541613cd8826d09,2026-12-24T18:00:00Z,Chantelle Cameron,Mikaela Mayer,0.693109,box-blend-v1,0.662351,median
+2026-12-02T20:14:45Z,3a96cc668323627c99152c158dd8eccb,2026-12-04T15:00:00Z,Charles Martin,Vladyslav Sirenko,0.192022,box-blend-v1,0.242830,pinnacle
+2026-12-02T20:14:45Z,cee6fc0bf7eb013f5c0d993afcacf80c,2026-12-04T19:00:00Z,Jesse Hart,Zak Chelli,0.440600,box-blend-v1,0.435897,pinnacle
+2026-12-02T20:14:45Z,584e2c7af822b1c2501131dd941d5fdc,2026-12-05T22:00:00Z,Alexis Rocha,Conah Walker,0.640644,box-blend-v1,0.650831,pinnacle
+2026-12-02T20:14:45Z,9b1dcce04470c40c5647966302e51a43,2026-12-13T05:00:00Z,Erislandy Lara,Tim Tszyu,0.511764,box-blend-v1,0.516304,median
