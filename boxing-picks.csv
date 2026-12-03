@@ -137,3 +137,6 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-03T09:21:54Z,cd6064f13df6535563afc8e17a396965,2026-12-04T18:10:00Z,Andrew Tabiti,Jack Massey,0.607704,box-blend-v1,0.562982,pinnacle
 2026-12-03T09:21:54Z,cee6fc0bf7eb013f5c0d993afcacf80c,2026-12-04T19:00:00Z,Jesse Hart,Zak Chelli,0.415969,box-blend-v1,0.411616,pinnacle
 2026-12-03T09:21:54Z,9b1dcce04470c40c5647966302e51a43,2026-12-13T05:00:00Z,Erislandy Lara,Tim Tszyu,0.527080,box-blend-v1,0.531429,median
+2026-12-03T18:10:56Z,3a96cc668323627c99152c158dd8eccb,2026-12-04T15:00:00Z,Charles Martin,Vladyslav Sirenko,0.166083,box-blend-v1,0.212174,pinnacle
+2026-12-03T18:10:56Z,9af783864b23e13f71d3418d29c68b9d,2026-12-04T19:00:00Z,Dan Garber,Frazer Clarke,0.034487,box-blend-v1,0.072753,median
+2026-12-03T18:10:56Z,cee6fc0bf7eb013f5c0d993afcacf80c,2026-12-04T19:00:00Z,Jesse Hart,Zak Chelli,0.453344,box-blend-v1,0.448454,pinnacle
