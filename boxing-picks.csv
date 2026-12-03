@@ -134,3 +134,6 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-02T20:14:45Z,cee6fc0bf7eb013f5c0d993afcacf80c,2026-12-04T19:00:00Z,Jesse Hart,Zak Chelli,0.440600,box-blend-v1,0.435897,pinnacle
 2026-12-02T20:14:45Z,584e2c7af822b1c2501131dd941d5fdc,2026-12-05T22:00:00Z,Alexis Rocha,Conah Walker,0.640644,box-blend-v1,0.650831,pinnacle
 2026-12-02T20:14:45Z,9b1dcce04470c40c5647966302e51a43,2026-12-13T05:00:00Z,Erislandy Lara,Tim Tszyu,0.511764,box-blend-v1,0.516304,median
+2026-12-03T09:21:54Z,cd6064f13df6535563afc8e17a396965,2026-12-04T18:10:00Z,Andrew Tabiti,Jack Massey,0.607704,box-blend-v1,0.562982,pinnacle
+2026-12-03T09:21:54Z,cee6fc0bf7eb013f5c0d993afcacf80c,2026-12-04T19:00:00Z,Jesse Hart,Zak Chelli,0.415969,box-blend-v1,0.411616,pinnacle
+2026-12-03T09:21:54Z,9b1dcce04470c40c5647966302e51a43,2026-12-13T05:00:00Z,Erislandy Lara,Tim Tszyu,0.527080,box-blend-v1,0.531429,median
