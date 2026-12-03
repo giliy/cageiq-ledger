@@ -173,6 +173,7 @@ created_at,mu_id,event,event_date,fighter_a,fighter_b,p_a,model,market_p_a,marke
 2026-11-20T20:02:50Z,45739,UFC Doha,2026-11-21,Jake Matthews,Tahir Abdullayev,0.666761,blend-v5,0.680899,pinnacle
 2026-11-22T21:33:04Z,45677,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Shara Magomedov,0.568105,blend-v5,0.602978,pinnacle
 2026-11-22T21:33:04Z,45871,UFC Saudi Arabia,2026-12-05,Mario Pinto,Serghei Spivac,0.758007,blend-v5,,
+2026-11-22T21:33:04Z,45879,UFC Saudi Arabia,2026-12-05,Ivan Gnizditskiy,Uran Satybaldiev,0.504978,blend-v5,,
 2026-12-01T23:35:12Z,46016,UFC BJJ 14,2026-12-04,Andrew Tackett,Chris Wojcik,0.500000,blend-v5,0.824176,median
 2026-12-01T23:35:12Z,46017,UFC BJJ 14,2026-12-04,Aurelie Le Vern,Brianna Ste-Marie,0.500000,blend-v5,,
 2026-12-01T23:35:12Z,46018,UFC BJJ 14,2026-12-04,Kody Steele,Matheus Camilo,0.306565,blend-v5,0.883978,median
