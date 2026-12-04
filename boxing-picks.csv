@@ -142,3 +142,4 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-03T18:10:56Z,cee6fc0bf7eb013f5c0d993afcacf80c,2026-12-04T19:00:00Z,Jesse Hart,Zak Chelli,0.453344,box-blend-v1,0.448454,pinnacle
 2026-12-03T22:47:17Z,3a96cc668323627c99152c158dd8eccb,2026-12-04T15:00:00Z,Charles Martin,Vladyslav Sirenko,0.176918,box-blend-v1,0.225045,pinnacle
 2026-12-03T22:47:17Z,c53310998e1048dc50950853f6ec3e78,2026-12-12T00:00:00Z,Deontay Wilder,Martin Bakole,0.350320,box-blend-v1,0.345748,median
+2026-12-04T09:50:29Z,584e2c7af822b1c2501131dd941d5fdc,2026-12-05T22:00:00Z,Alexis Rocha,Conah Walker,0.675298,box-blend-v1,0.684685,pinnacle

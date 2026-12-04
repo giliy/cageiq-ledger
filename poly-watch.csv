@@ -183,3 +183,5 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-02T20:11:33Z,45677,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Shara Magomedov,0.5050,0.5652,pinnacle,123586
 2026-12-03T09:19:00Z,45677,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Shara Magomedov,0.5050,0.5590,pinnacle,169260
 2026-12-03T18:08:15Z,45879,UFC Saudi Arabia,2026-12-05,Ivan Gnizditskiy,Uran Satybaldiev,0.4250,0.4337,pinnacle,4465
+2026-12-03T18:08:15Z,46039,UFC 335,2026-12-13,Ethyn Ewing,Kyler Phillips,0.7000,0.7069,median,45
+2026-12-03T22:44:15Z,46039,UFC 335,2026-12-13,Ethyn Ewing,Kyler Phillips,0.7000,0.7069,median,45
