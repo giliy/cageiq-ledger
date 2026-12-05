@@ -182,6 +182,8 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-02T09:32:40Z,45677,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Shara Magomedov,0.5950,0.5985,pinnacle,10655
 2026-12-02T20:11:33Z,45677,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Shara Magomedov,0.5050,0.5652,pinnacle,123586
 2026-12-03T09:19:00Z,45677,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Shara Magomedov,0.5050,0.5590,pinnacle,169260
-2026-12-03T18:08:15Z,45879,UFC Saudi Arabia,2026-12-05,Ivan Gnizditskiy,Uran Satybaldiev,0.4250,0.4337,pinnacle,4465
-2026-12-03T18:08:15Z,46039,UFC 335,2026-12-13,Ethyn Ewing,Kyler Phillips,0.7000,0.7069,median,45
-2026-12-03T22:44:15Z,46039,UFC 335,2026-12-13,Ethyn Ewing,Kyler Phillips,0.7000,0.7069,median,45
+2026-12-03T09:19:00Z,46014,UFC Saudi Arabia,2026-12-05,Anvarbek Daniyalbekov,Robert Bryczek,0.6750,0.6773,pinnacle,18
+2026-12-03T18:08:15Z,46014,UFC Saudi Arabia,2026-12-05,Anvarbek Daniyalbekov,Robert Bryczek,0.7150,0.7146,pinnacle,118
+2026-12-03T22:44:15Z,46014,UFC Saudi Arabia,2026-12-05,Anvarbek Daniyalbekov,Robert Bryczek,0.7150,0.7128,pinnacle,118
+2026-12-04T09:47:23Z,46014,UFC Saudi Arabia,2026-12-05,Anvarbek Daniyalbekov,Robert Bryczek,0.7150,0.7119,pinnacle,129
+2026-12-04T20:12:32Z,46014,UFC Saudi Arabia,2026-12-05,Anvarbek Daniyalbekov,Robert Bryczek,0.7050,0.7119,pinnacle,288
