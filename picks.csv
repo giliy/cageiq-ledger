@@ -181,5 +181,5 @@ created_at,mu_id,event,event_date,fighter_a,fighter_b,p_a,model,market_p_a,marke
 2026-12-01T23:35:12Z,46020,UFC BJJ 14,2026-12-04,Keith Krikorian,Kennedy Maciel,0.500000,blend-v5,,
 2026-12-01T23:35:12Z,46021,UFC BJJ 14,2026-12-04,Dan Manasoiu,Nick Hartman,0.500000,blend-v5,,
 2026-12-01T23:35:12Z,46022,UFC BJJ 14,2026-12-04,Marco Mendes,Pierre Olivier Leclerc,0.500000,blend-v5,,
+2026-12-01T23:35:12Z,46039,UFC 335,2026-12-13,Ethyn Ewing,Kyler Phillips,0.550536,blend-v5,0.712766,median
 2026-12-01T23:35:12Z,46040,UFC 335,2026-12-13,Chris Ewert,Damian Pinas,0.257137,blend-v5,,
-2026-12-03T22:35:36Z,46071,UFC 335,2026-12-13,Chris Gutierrez,Cody Haddon,0.341205,blend-v5,0.260521,median

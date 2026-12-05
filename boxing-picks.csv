@@ -146,3 +146,7 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-04T20:15:34Z,c53310998e1048dc50950853f6ec3e78,2026-12-12T00:00:00Z,Deontay Wilder,Martin Bakole,0.338811,box-blend-v1,0.334101,median
 2026-12-04T20:15:34Z,f8752c980bd62c3a3c7f2288d266b404,2026-12-13T03:00:00Z,Elnur Samedov,Liam Wilson,0.569768,box-blend-v1,0.505747,median
 2026-12-05T14:12:32Z,f8752c980bd62c3a3c7f2288d266b404,2026-12-13T03:00:00Z,Elnur Samedov,Liam Wilson,0.592173,box-blend-v1,0.528474,median
+2026-12-05T23:42:06Z,781ec0e603384a14d54ccaa6f5851015,2026-12-06T03:15:00Z,Brian Mendoza,Vergil Ortiz Jr,0.075830,box-blend-v1,0.098696,pinnacle
+2026-12-05T23:42:06Z,f127bd9081b2b679783d6e9af86fa89c,2026-12-10T16:00:00Z,Jeamie Tshikeva,Justis Huni,0.125183,box-blend-v1,0.148352,median
+2026-12-05T23:42:06Z,815ba59b8c680a77040ec506bbd0ba40,2026-12-13T04:30:00Z,Brock Jarvis,Jermell Charlo,0.063428,box-blend-v1,0.101942,median
+2026-12-05T23:42:06Z,4453fea37e575796ab833b75f4c17a39,2026-12-20T03:00:00Z,Abel Ramos,Brian Norman Jr,0.069818,box-blend-v1,0.161151,median
