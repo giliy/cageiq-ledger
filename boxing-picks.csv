@@ -150,3 +150,4 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-05T23:42:06Z,f127bd9081b2b679783d6e9af86fa89c,2026-12-10T16:00:00Z,Jeamie Tshikeva,Justis Huni,0.125183,box-blend-v1,0.148352,median
 2026-12-05T23:42:06Z,815ba59b8c680a77040ec506bbd0ba40,2026-12-13T04:30:00Z,Brock Jarvis,Jermell Charlo,0.063428,box-blend-v1,0.101942,median
 2026-12-05T23:42:06Z,4453fea37e575796ab833b75f4c17a39,2026-12-20T03:00:00Z,Abel Ramos,Brian Norman Jr,0.069818,box-blend-v1,0.161151,median
+2026-12-06T07:12:28Z,306fb42ada914a719a4b80fd11c2d594,2026-12-11T16:00:00Z,Joe Cordina,Mauricio Lara,0.679372,box-blend-v1,0.691415,median
