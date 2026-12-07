@@ -172,7 +172,21 @@ created_at,mu_id,event,event_date,fighter_a,fighter_b,p_a,model,market_p_a,marke
 2026-11-19T20:59:57Z,45738,UFC Doha,2026-11-21,Alessandro Costa,Amir Albazi,0.515642,blend-v5,0.503896,pinnacle
 2026-11-20T20:02:50Z,45739,UFC Doha,2026-11-21,Jake Matthews,Tahir Abdullayev,0.666761,blend-v5,0.680899,pinnacle
 2026-11-22T21:33:04Z,45677,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Shara Magomedov,0.568105,blend-v5,0.602978,pinnacle
+2026-11-22T21:33:04Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.585674,blend-v5,0.618582,pinnacle
 2026-11-22T21:33:04Z,45871,UFC Saudi Arabia,2026-12-05,Mario Pinto,Serghei Spivac,0.758007,blend-v5,,
+2026-11-22T21:33:04Z,45872,UFC Saudi Arabia,2026-12-05,Islam Dulatov,Levan Chokheli,0.500237,blend-v5,0.693382,median
+2026-11-22T21:33:04Z,45873,UFC Saudi Arabia,2026-12-05,Gabriel Santos,Luke Riley,0.351267,blend-v5,0.463807,median
+2026-11-22T21:33:04Z,45874,UFC Saudi Arabia,2026-12-05,Elves Brener,Mateusz Rebecki,0.472182,blend-v5,,
+2026-11-22T21:33:04Z,45875,UFC Saudi Arabia,2026-12-05,Abdul Hussein,Hecher Sosa,0.509147,blend-v5,,
+2026-11-22T21:33:04Z,45876,UFC Saudi Arabia,2026-12-05,Ion Cutelaba,Magomed Tuchalov,0.346061,blend-v5,0.348235,median
+2026-11-22T21:33:04Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.387441,blend-v5,0.435802,median
+2026-11-22T21:33:04Z,45878,UFC Saudi Arabia,2026-12-05,Akbar Abdullaev,Mairon Santos,0.216477,blend-v5,0.678487,median
+2026-11-22T21:33:04Z,45879,UFC Saudi Arabia,2026-12-05,Ivan Gnizditskiy,Uran Satybaldiev,0.504978,blend-v5,,
+2026-11-22T22:33:07Z,45873,UFC Saudi Arabia,2026-12-05,Gabriel Santos,Luke Riley,0.365951,blend-v5,0.463807,median
+2026-11-22T22:33:07Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.371468,blend-v5,0.435802,median
+2026-11-22T22:33:07Z,45880,UFC Saudi Arabia,2026-12-05,JunYong Park,Marco Tulio,0.384225,blend-v5,,
+2026-11-22T22:33:07Z,45881,UFC Saudi Arabia,2026-12-05,Mahammadali Osmanli,Pavel Andrusca,0.257345,blend-v5,,
+2026-11-23T04:32:40Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.466302,blend-v5,0.573604,pinnacle
 2026-12-01T23:35:12Z,46014,UFC Saudi Arabia,2026-12-05,Anvarbek Daniyalbekov,Robert Bryczek,0.566627,blend-v5,,
 2026-12-01T23:35:12Z,46016,UFC BJJ 14,2026-12-04,Andrew Tackett,Chris Wojcik,0.500000,blend-v5,0.824176,median
 2026-12-01T23:35:12Z,46017,UFC BJJ 14,2026-12-04,Aurelie Le Vern,Brianna Ste-Marie,0.500000,blend-v5,,
@@ -182,4 +196,21 @@ created_at,mu_id,event,event_date,fighter_a,fighter_b,p_a,model,market_p_a,marke
 2026-12-01T23:35:12Z,46021,UFC BJJ 14,2026-12-04,Dan Manasoiu,Nick Hartman,0.500000,blend-v5,,
 2026-12-01T23:35:12Z,46022,UFC BJJ 14,2026-12-04,Marco Mendes,Pierre Olivier Leclerc,0.500000,blend-v5,,
 2026-12-01T23:35:12Z,46039,UFC 335,2026-12-13,Ethyn Ewing,Kyler Phillips,0.550536,blend-v5,0.712766,median
-2026-12-01T23:35:12Z,46040,UFC 335,2026-12-13,Chris Ewert,Damian Pinas,0.257137,blend-v5,,
+2026-12-02T07:05:29Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.604494,blend-v5,0.609877,pinnacle
+2026-12-02T07:05:29Z,45873,UFC Saudi Arabia,2026-12-05,Gabriel Santos,Luke Riley,0.350191,blend-v5,0.474093,pinnacle
+2026-12-02T07:05:29Z,45878,UFC Saudi Arabia,2026-12-05,Akbar Abdullaev,Mairon Santos,0.202580,blend-v5,0.746063,pinnacle
+2026-12-02T07:05:29Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.456200,blend-v5,0.534884,pinnacle
+2026-12-02T20:02:58Z,46054,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Roman Kopylov,0.696083,blend-v5,0.577215,median
+2026-12-03T09:11:50Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.589020,blend-v5,0.595000,pinnacle
+2026-12-03T09:11:50Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.470610,blend-v5,0.532300,pinnacle
+2026-12-03T09:11:50Z,46054,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Roman Kopylov,0.733970,blend-v5,0.584383,median
+2026-12-03T09:35:16Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.354894,blend-v5,0.456186,pinnacle
+2026-12-03T09:35:16Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.459156,blend-v5,0.532300,pinnacle
+2026-12-03T22:35:36Z,46068,UFC 335,2026-12-13,Nilson Rojas,Roque Conceicao,0.441710,blend-v5,0.369565,median
+2026-12-04T09:44:54Z,45876,UFC Saudi Arabia,2026-12-05,Ion Cutelaba,Magomed Tuchalov,0.334236,blend-v5,0.384236,pinnacle
+2026-12-04T09:44:54Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.368585,blend-v5,0.458763,pinnacle
+2026-12-05T14:35:34Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.379880,blend-v5,0.435443,pinnacle
+2026-12-05T14:35:34Z,45878,UFC Saudi Arabia,2026-12-05,Akbar Abdullaev,Mairon Santos,0.213336,blend-v5,0.727088,pinnacle
+2026-12-06T07:06:16Z,45873,UFC Saudi Arabia,2026-12-05,Gabriel Santos,Luke Riley,0.367239,blend-v5,0.471795,pinnacle
+2026-12-06T07:06:16Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.366656,blend-v5,0.435443,pinnacle
+2026-12-06T07:06:16Z,46054,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Roman Kopylov,0.744151,blend-v5,0.588529,pinnacle

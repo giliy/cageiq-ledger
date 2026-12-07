@@ -9,3 +9,8 @@ logged_at,rule,mu_id,event,event_date,fighter,opponent,judge_p,market_p,price,bo
 2026-11-21T07:07:28Z,age_fav,45735,UFC Doha,2026-11-21,Ikram Aliskerov,Jared Cannonier,0.7311,0.7284,1.340,19,Ikram Aliskerov is 9 years younger (34 vs 43)
 2026-11-21T07:07:28Z,age_fav,45676,UFC Doha,2026-11-21,Kevin Vallejos,Aljamain Sterling,0.5810,0.5438,1.760,18,Kevin Vallejos is 12 years younger (25 vs 37)
 2026-11-21T07:07:28Z,rust_fav,45733,UFC Doha,2026-11-21,Dan Hooker,Brian Ortega,0.3460,0.6304,1.530,18,Brian Ortega hasn't fought in 15 months; Dan Hooker fought 3 months ago
+2026-12-05T14:09:21Z,judge_fav,45873,UFC Saudi Arabia,2026-12-05,Luke Riley,Gabriel Santos,0.6498,0.5259,1.790,21,"the Judge 65%, the market 53%"
+2026-12-05T14:09:21Z,rust_fav,45873,UFC Saudi Arabia,2026-12-05,Luke Riley,Gabriel Santos,0.6498,0.5259,1.790,21,Gabriel Santos hasn't fought in 22 months; Luke Riley fought 5 months ago
+2026-12-05T14:09:21Z,judge_fav,46054,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Roman Kopylov,0.7340,0.5844,1.560,21,"the Judge 73%, the market 58%"
+2026-12-05T14:09:21Z,judge_fav,45876,UFC Saudi Arabia,2026-12-05,Magomed Tuchalov,Ion Cutelaba,0.6658,0.6158,1.540,21,"the Judge 67%, the market 62%"
+2026-12-05T14:09:21Z,judge_fav,45877,UFC Saudi Arabia,2026-12-05,Jafel Filho,Bruno Silva,0.6314,0.5412,1.740,17,"the Judge 63%, the market 54%"
