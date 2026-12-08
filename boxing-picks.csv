@@ -163,3 +163,4 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-07T22:08:04Z,9b1dcce04470c40c5647966302e51a43,2026-12-13T05:00:00Z,Erislandy Lara,Tim Tszyu,0.473906,box-blend-v1,0.479167,pinnacle
 2026-12-07T22:08:04Z,4453fea37e575796ab833b75f4c17a39,2026-12-20T03:00:00Z,Abel Ramos,Brian Norman Jr,0.173362,box-blend-v1,0.346779,median
 2026-12-07T22:08:04Z,b9f92763c9ba2ddd9404c647fb25513c,2026-12-24T19:00:00Z,Cédric Doumbé,Jake Paul,0.287913,box-blend-v1,0.279412,pinnacle
+2026-12-08T07:10:59Z,c53310998e1048dc50950853f6ec3e78,2026-12-12T00:00:00Z,Deontay Wilder,Martin Bakole,0.314472,box-blend-v1,0.310268,pinnacle
