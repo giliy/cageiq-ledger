@@ -169,3 +169,9 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-09T22:39:49Z,090eb704233e5a76c8ef0a97e14641e0,2026-12-12T17:00:00Z,Ishmael Davis,Junaid Bostan,0.540065,box-blend-v1,0.561538,pinnacle
 2026-12-09T22:39:49Z,96a13a447a733d921579b1a769923a56,2026-12-12T21:00:00Z,George Liddard,Michel Soro,0.844441,box-blend-v1,0.807443,pinnacle
 2026-12-09T22:39:49Z,9b1dcce04470c40c5647966302e51a43,2026-12-13T05:00:00Z,Erislandy Lara,Tim Tszyu,0.485731,box-blend-v1,0.490862,pinnacle
+2026-12-10T18:19:09Z,306fb42ada914a719a4b80fd11c2d594,2026-12-11T20:30:00Z,Joe Cordina,Mauricio Lara,0.727322,box-blend-v1,0.737374,pinnacle
+2026-12-10T18:19:09Z,c53310998e1048dc50950853f6ec3e78,2026-12-12T01:00:00Z,Deontay Wilder,Martin Bakole,0.350380,box-blend-v1,0.345882,pinnacle
+2026-12-10T18:19:09Z,0b629a238b2f333babea078766b9a4bb,2026-12-12T02:00:00Z,Anthony Joshua,Tyson Fury,0.435640,box-blend-v1,0.422111,pinnacle
+2026-12-10T18:19:09Z,090eb704233e5a76c8ef0a97e14641e0,2026-12-12T17:00:00Z,Ishmael Davis,Junaid Bostan,0.480166,box-blend-v1,0.502604,pinnacle
+2026-12-10T18:19:09Z,f96418d6a27b2c947959f8b3576132c4,2026-12-12T22:00:00Z,Callum Smith,Dmitry Bivol,0.075215,box-blend-v1,0.086921,pinnacle
+2026-12-10T18:19:09Z,4453fea37e575796ab833b75f4c17a39,2026-12-20T03:00:00Z,Abel Ramos,Brian Norman Jr,0.071111,box-blend-v1,0.163768,median
