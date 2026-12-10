@@ -175,3 +175,4 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-10T18:19:09Z,090eb704233e5a76c8ef0a97e14641e0,2026-12-12T17:00:00Z,Ishmael Davis,Junaid Bostan,0.480166,box-blend-v1,0.502604,pinnacle
 2026-12-10T18:19:09Z,f96418d6a27b2c947959f8b3576132c4,2026-12-12T22:00:00Z,Callum Smith,Dmitry Bivol,0.075215,box-blend-v1,0.086921,pinnacle
 2026-12-10T18:19:09Z,4453fea37e575796ab833b75f4c17a39,2026-12-20T03:00:00Z,Abel Ramos,Brian Norman Jr,0.071111,box-blend-v1,0.163768,median
+2026-12-10T19:15:26Z,306fb42ada914a719a4b80fd11c2d594,2026-12-11T20:30:00Z,Joe Cordina,Mauricio Lara,0.688871,box-blend-v1,0.700219,pinnacle
