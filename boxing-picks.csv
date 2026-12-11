@@ -177,3 +177,5 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-10T18:19:09Z,4453fea37e575796ab833b75f4c17a39,2026-12-20T03:00:00Z,Abel Ramos,Brian Norman Jr,0.071111,box-blend-v1,0.163768,median
 2026-12-10T19:15:26Z,306fb42ada914a719a4b80fd11c2d594,2026-12-11T20:30:00Z,Joe Cordina,Mauricio Lara,0.688871,box-blend-v1,0.700219,pinnacle
 2026-12-10T21:19:44Z,c53310998e1048dc50950853f6ec3e78,2026-12-12T01:00:00Z,Deontay Wilder,Martin Bakole,0.329816,box-blend-v1,0.325688,pinnacle
+2026-12-11T06:15:00Z,96a13a447a733d921579b1a769923a56,2026-12-12T21:00:00Z,George Liddard,Michel Soro,0.865770,box-blend-v1,0.832362,pinnacle
+2026-12-11T06:15:00Z,f8752c980bd62c3a3c7f2288d266b404,2026-12-13T03:00:00Z,Elnur Samedov,Liam Wilson,0.540820,box-blend-v1,0.476562,pinnacle
