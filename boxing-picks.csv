@@ -180,3 +180,7 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-11T06:15:00Z,96a13a447a733d921579b1a769923a56,2026-12-12T21:00:00Z,George Liddard,Michel Soro,0.865770,box-blend-v1,0.832362,pinnacle
 2026-12-11T06:15:00Z,f8752c980bd62c3a3c7f2288d266b404,2026-12-13T03:00:00Z,Elnur Samedov,Liam Wilson,0.540820,box-blend-v1,0.476562,pinnacle
 2026-12-11T09:23:37Z,f96418d6a27b2c947959f8b3576132c4,2026-12-12T22:00:00Z,Callum Smith,Dmitry Bivol,0.085669,box-blend-v1,0.098788,pinnacle
+2026-12-11T20:20:15Z,c53310998e1048dc50950853f6ec3e78,2026-12-12T00:30:00Z,Deontay Wilder,Martin Bakole,0.363512,box-blend-v1,0.358852,pinnacle
+2026-12-11T20:20:15Z,0b629a238b2f333babea078766b9a4bb,2026-12-12T01:30:00Z,Anthony Joshua,Tyson Fury,0.405068,box-blend-v1,0.392157,pinnacle
+2026-12-11T20:20:15Z,090eb704233e5a76c8ef0a97e14641e0,2026-12-12T17:00:00Z,Ishmael Davis,Junaid Bostan,0.468566,box-blend-v1,0.490862,pinnacle
+2026-12-11T20:20:15Z,96a13a447a733d921579b1a769923a56,2026-12-12T21:00:00Z,George Liddard,Michel Soro,0.843539,box-blend-v1,0.806189,pinnacle
