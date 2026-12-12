@@ -186,3 +186,6 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-11T20:20:15Z,96a13a447a733d921579b1a769923a56,2026-12-12T21:00:00Z,George Liddard,Michel Soro,0.843539,box-blend-v1,0.806189,pinnacle
 2026-12-12T07:12:07Z,9b1dcce04470c40c5647966302e51a43,2026-12-13T05:00:00Z,Erislandy Lara,Tim Tszyu,0.470734,box-blend-v1,0.476562,pinnacle
 2026-12-12T07:12:07Z,b417c9e0f48ea6e5de3957cf9f44daac,2026-12-19T21:00:00Z,Lewis Crocker,Owen Cooper,0.803610,box-blend-v1,0.782689,median
+2026-12-12T23:24:38Z,9b1dcce04470c40c5647966302e51a43,2026-12-13T05:00:00Z,Erislandy Lara,Tim Tszyu,0.442333,box-blend-v1,0.448454,pinnacle
+2026-12-12T23:24:38Z,4d1792b1827c82c24c4f786a9115cf93,2026-12-20T04:00:00Z,Devin Haney,Liam Paro,0.875371,box-blend-v1,0.875740,median
+2026-12-12T23:24:38Z,cf7260b1436326cc90f35d62a4534fb6,2026-12-20T14:00:00Z,Jarrell Miller,Tony Yoka,0.659158,box-blend-v1,0.710378,median
