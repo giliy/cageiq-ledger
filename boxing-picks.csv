@@ -191,3 +191,8 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-12T23:24:38Z,cf7260b1436326cc90f35d62a4534fb6,2026-12-20T14:00:00Z,Jarrell Miller,Tony Yoka,0.659158,box-blend-v1,0.710378,median
 2026-12-13T11:53:54Z,ca7777125867ff2fdf31e4aefdf6c8d7,2026-12-20T01:05:00Z,Delante Johnson,Julio Luna Avila,0.947996,box-blend-v1,0.865140,median
 2026-12-13T11:53:54Z,4d1792b1827c82c24c4f786a9115cf93,2026-12-20T04:00:00Z,Devin Haney,Liam Paro,0.861391,box-blend-v1,0.862070,median
+2026-12-13T23:11:27Z,b417c9e0f48ea6e5de3957cf9f44daac,2026-12-19T21:00:00Z,Lewis Crocker,Owen Cooper,0.833898,box-blend-v1,0.815047,pinnacle
+2026-12-13T23:11:27Z,98d4d39d24bb5922ea4f2534111d4c8f,2026-12-19T22:00:00Z,Anthony Cacace,Nick Ball,0.648055,box-blend-v1,0.630170,pinnacle
+2026-12-13T23:11:27Z,ca7777125867ff2fdf31e4aefdf6c8d7,2026-12-20T01:05:00Z,Delante Johnson,Julio Luna Avila,0.960311,box-blend-v1,0.894581,pinnacle
+2026-12-13T23:11:27Z,4453fea37e575796ab833b75f4c17a39,2026-12-20T03:00:00Z,Abel Ramos,Brian Norman Jr,0.060307,box-blend-v1,0.141593,pinnacle
+2026-12-13T23:11:27Z,4d1792b1827c82c24c4f786a9115cf93,2026-12-20T04:00:00Z,Devin Haney,Liam Paro,0.901301,box-blend-v1,0.901395,pinnacle
