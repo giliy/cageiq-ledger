@@ -189,3 +189,5 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-12T23:24:38Z,9b1dcce04470c40c5647966302e51a43,2026-12-13T05:00:00Z,Erislandy Lara,Tim Tszyu,0.442333,box-blend-v1,0.448454,pinnacle
 2026-12-12T23:24:38Z,4d1792b1827c82c24c4f786a9115cf93,2026-12-20T04:00:00Z,Devin Haney,Liam Paro,0.875371,box-blend-v1,0.875740,median
 2026-12-12T23:24:38Z,cf7260b1436326cc90f35d62a4534fb6,2026-12-20T14:00:00Z,Jarrell Miller,Tony Yoka,0.659158,box-blend-v1,0.710378,median
+2026-12-13T11:53:54Z,ca7777125867ff2fdf31e4aefdf6c8d7,2026-12-20T01:05:00Z,Delante Johnson,Julio Luna Avila,0.947996,box-blend-v1,0.865140,median
+2026-12-13T11:53:54Z,4d1792b1827c82c24c4f786a9115cf93,2026-12-20T04:00:00Z,Devin Haney,Liam Paro,0.861391,box-blend-v1,0.862070,median

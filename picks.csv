@@ -196,21 +196,38 @@ created_at,mu_id,event,event_date,fighter_a,fighter_b,p_a,model,market_p_a,marke
 2026-12-01T23:35:12Z,46021,UFC BJJ 14,2026-12-04,Dan Manasoiu,Nick Hartman,0.500000,blend-v5,,
 2026-12-01T23:35:12Z,46022,UFC BJJ 14,2026-12-04,Marco Mendes,Pierre Olivier Leclerc,0.500000,blend-v5,,
 2026-12-01T23:35:12Z,46039,UFC 335,2026-12-13,Ethyn Ewing,Kyler Phillips,0.550536,blend-v5,0.712766,median
+2026-12-01T23:35:12Z,46040,UFC 335,2026-12-13,Chris Ewert,Damian Pinas,0.257137,blend-v5,,
 2026-12-02T07:05:29Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.604494,blend-v5,0.609877,pinnacle
 2026-12-02T07:05:29Z,45873,UFC Saudi Arabia,2026-12-05,Gabriel Santos,Luke Riley,0.350191,blend-v5,0.474093,pinnacle
 2026-12-02T07:05:29Z,45878,UFC Saudi Arabia,2026-12-05,Akbar Abdullaev,Mairon Santos,0.202580,blend-v5,0.746063,pinnacle
 2026-12-02T07:05:29Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.456200,blend-v5,0.534884,pinnacle
 2026-12-02T20:02:58Z,46054,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Roman Kopylov,0.696083,blend-v5,0.577215,median
+2026-12-02T20:02:58Z,46055,UFC 335,2026-12-13,Jacqueline Cavalcanti,Michelle Montague,0.659010,blend-v5,0.419192,median
+2026-12-02T20:02:58Z,46056,UFC 335,2026-12-13,Junior Tafa,Quentin Pasley,0.445551,blend-v5,0.229779,median
 2026-12-03T09:11:50Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.589020,blend-v5,0.595000,pinnacle
 2026-12-03T09:11:50Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.470610,blend-v5,0.532300,pinnacle
 2026-12-03T09:11:50Z,46054,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Roman Kopylov,0.733970,blend-v5,0.584383,median
 2026-12-03T09:35:16Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.354894,blend-v5,0.456186,pinnacle
 2026-12-03T09:35:16Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.459156,blend-v5,0.532300,pinnacle
 2026-12-03T22:35:36Z,46068,UFC 335,2026-12-13,Nilson Rojas,Roque Conceicao,0.441710,blend-v5,0.369565,median
+2026-12-03T22:35:36Z,46069,UFC 335,2026-12-13,Angela Hill,Shanelle Dyer,0.215932,blend-v5,0.293103,median
+2026-12-03T22:35:36Z,46070,UFC 335,2026-12-13,Chase Hooper,Chris Padilla,0.440046,blend-v5,0.357995,median
+2026-12-03T22:35:36Z,46071,UFC 335,2026-12-13,Chris Gutierrez,Cody Haddon,0.341205,blend-v5,0.260521,median
 2026-12-04T09:44:54Z,45876,UFC Saudi Arabia,2026-12-05,Ion Cutelaba,Magomed Tuchalov,0.334236,blend-v5,0.384236,pinnacle
 2026-12-04T09:44:54Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.368585,blend-v5,0.458763,pinnacle
 2026-12-05T14:35:34Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.379880,blend-v5,0.435443,pinnacle
 2026-12-05T14:35:34Z,45878,UFC Saudi Arabia,2026-12-05,Akbar Abdullaev,Mairon Santos,0.213336,blend-v5,0.727088,pinnacle
+2026-12-05T23:35:39Z,46109,UFC 335,2026-12-13,John Yannis,Malcolm Wellmaker,0.611666,blend-v5,0.393564,median
+2026-12-05T23:35:39Z,46110,UFC 335,2026-12-13,Jared Gordon,King Green,0.428416,blend-v5,0.337209,median
 2026-12-06T07:06:16Z,45873,UFC Saudi Arabia,2026-12-05,Gabriel Santos,Luke Riley,0.367239,blend-v5,0.471795,pinnacle
 2026-12-06T07:06:16Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.366656,blend-v5,0.435443,pinnacle
 2026-12-06T07:06:16Z,46054,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Roman Kopylov,0.744151,blend-v5,0.588529,pinnacle
+2026-12-06T07:06:16Z,46071,UFC 335,2026-12-12,Chris Gutierrez,Cody Haddon,0.329549,blend-v5,0.266802,median
+2026-12-07T03:36:07Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.304067,blend-v5,0.143590,median
+2026-12-08T07:05:53Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.258102,blend-v5,0.145286,median
+2026-12-10T18:05:29Z,46069,UFC 335,2026-12-12,Angela Hill,Shanelle Dyer,0.189496,blend-v5,0.295896,pinnacle
+2026-12-10T18:05:29Z,46070,UFC 335,2026-12-12,Chase Hooper,Chris Padilla,0.458255,blend-v5,0.371359,pinnacle
+2026-12-12T07:05:35Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.206678,blend-v5,0.110101,pinnacle
+2026-12-12T07:05:35Z,46056,UFC 335,2026-12-12,Junior Tafa,Quentin Pasley,0.413376,blend-v5,0.251953,pinnacle
+2026-12-12T09:34:27Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.257289,blend-v5,0.110101,pinnacle
+2026-12-12T23:14:04Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.206678,blend-v5,0.125850,pinnacle

@@ -14,3 +14,6 @@ logged_at,rule,mu_id,event,event_date,fighter,opponent,judge_p,market_p,price,bo
 2026-12-05T14:09:21Z,judge_fav,46054,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Roman Kopylov,0.7340,0.5844,1.560,21,"the Judge 73%, the market 58%"
 2026-12-05T14:09:21Z,judge_fav,45876,UFC Saudi Arabia,2026-12-05,Magomed Tuchalov,Ion Cutelaba,0.6658,0.6158,1.540,21,"the Judge 67%, the market 62%"
 2026-12-05T14:09:21Z,judge_fav,45877,UFC Saudi Arabia,2026-12-05,Jafel Filho,Bruno Silva,0.6314,0.5412,1.740,17,"the Judge 63%, the market 54%"
+2026-12-12T07:09:00Z,age_fav,46040,UFC 335,2026-12-12,Damian Pinas,Chris Ewert,0.7419,0.8547,1.070,17,Damian Pinas is 9 years younger (25 vs 33)
+2026-12-12T07:09:00Z,judge_fav,46069,UFC 335,2026-12-12,Shanelle Dyer,Angela Hill,0.8105,0.7041,1.370,15,"the Judge 81%, the market 70%"
+2026-12-12T07:09:00Z,age_fav,46069,UFC 335,2026-12-12,Shanelle Dyer,Angela Hill,0.8105,0.7041,1.370,15,Shanelle Dyer is 16 years younger (26 vs 42)
