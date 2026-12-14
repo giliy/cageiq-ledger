@@ -17,3 +17,4 @@ logged_at,rule,mu_id,event,event_date,fighter,opponent,judge_p,market_p,price,bo
 2026-12-12T07:09:00Z,age_fav,46040,UFC 335,2026-12-12,Damian Pinas,Chris Ewert,0.7419,0.8547,1.070,17,Damian Pinas is 9 years younger (25 vs 33)
 2026-12-12T07:09:00Z,judge_fav,46069,UFC 335,2026-12-12,Shanelle Dyer,Angela Hill,0.8105,0.7041,1.370,15,"the Judge 81%, the market 70%"
 2026-12-12T07:09:00Z,age_fav,46069,UFC 335,2026-12-12,Shanelle Dyer,Angela Hill,0.8105,0.7041,1.370,15,Shanelle Dyer is 16 years younger (26 vs 42)
+2026-12-13T04:37:11Z,judge_fav,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.7328,0.6479,1.390,20,"the Judge 73%, the market 65%"

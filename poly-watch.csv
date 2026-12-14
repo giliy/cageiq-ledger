@@ -190,6 +190,7 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-01T07:07:34Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.4600,0.4499,pinnacle,66
 2026-12-01T07:07:34Z,45881,UFC Saudi Arabia,2026-12-05,Mahammadali Osmanli,Pavel Andrusca,0.4300,0.4425,pinnacle,51
 2026-12-01T07:07:34Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.5350,0.5323,pinnacle,30
+2026-12-01T07:07:34Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3750,0.3618,median,14
 2026-12-01T23:46:31Z,45677,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Shara Magomedov,0.5950,0.5985,pinnacle,9535
 2026-12-01T23:46:31Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.5850,0.6099,pinnacle,45337
 2026-12-01T23:46:31Z,45872,UFC Saudi Arabia,2026-12-05,Islam Dulatov,Levan Chokheli,0.6050,0.5950,pinnacle,1331
@@ -199,6 +200,7 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-01T23:46:31Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.4600,0.4499,pinnacle,159
 2026-12-01T23:46:31Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.5400,0.5349,pinnacle,105
 2026-12-01T23:46:31Z,45881,UFC Saudi Arabia,2026-12-05,Mahammadali Osmanli,Pavel Andrusca,0.4450,0.4436,pinnacle,1076
+2026-12-01T23:46:31Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5800,0.5671,median,626
 2026-12-02T00:39:44Z,45677,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Shara Magomedov,0.5950,0.5985,pinnacle,9559
 2026-12-02T00:39:44Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.5950,0.6099,pinnacle,45962
 2026-12-02T00:39:44Z,45872,UFC Saudi Arabia,2026-12-05,Islam Dulatov,Levan Chokheli,0.6050,0.5950,pinnacle,1347
@@ -208,6 +210,7 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-02T00:39:44Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.4600,0.4499,pinnacle,159
 2026-12-02T00:39:44Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.5400,0.5349,pinnacle,105
 2026-12-02T00:39:44Z,45881,UFC Saudi Arabia,2026-12-05,Mahammadali Osmanli,Pavel Andrusca,0.4450,0.4436,pinnacle,1079
+2026-12-02T00:39:44Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5900,0.5663,median,639
 2026-12-02T01:37:27Z,45677,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Shara Magomedov,0.5950,0.5985,pinnacle,9559
 2026-12-02T01:37:27Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.5900,0.6099,pinnacle,45962
 2026-12-02T01:37:27Z,45872,UFC Saudi Arabia,2026-12-05,Islam Dulatov,Levan Chokheli,0.6050,0.5950,pinnacle,1347
@@ -217,6 +220,7 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-02T01:37:27Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.4600,0.4499,pinnacle,159
 2026-12-02T01:37:27Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.5400,0.5349,pinnacle,105
 2026-12-02T01:37:27Z,45881,UFC Saudi Arabia,2026-12-05,Mahammadali Osmanli,Pavel Andrusca,0.4450,0.4436,pinnacle,1079
+2026-12-02T01:37:27Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5850,0.5671,median,639
 2026-12-02T04:40:52Z,45677,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Shara Magomedov,0.5950,0.5985,pinnacle,9730
 2026-12-02T04:40:52Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.5900,0.6099,pinnacle,46717
 2026-12-02T04:40:52Z,45872,UFC Saudi Arabia,2026-12-05,Islam Dulatov,Levan Chokheli,0.6050,0.5950,pinnacle,2470
@@ -226,6 +230,7 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-02T04:40:52Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.4550,0.4499,pinnacle,159
 2026-12-02T04:40:52Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.5400,0.5349,pinnacle,105
 2026-12-02T04:40:52Z,45881,UFC Saudi Arabia,2026-12-05,Mahammadali Osmanli,Pavel Andrusca,0.4450,0.4436,pinnacle,1079
+2026-12-02T04:40:52Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5900,0.5671,median,639
 2026-12-02T07:07:40Z,45677,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Shara Magomedov,0.5950,0.5985,pinnacle,10548
 2026-12-02T07:07:40Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.5900,0.6099,pinnacle,48050
 2026-12-02T07:07:40Z,45872,UFC Saudi Arabia,2026-12-05,Islam Dulatov,Levan Chokheli,0.6050,0.5950,pinnacle,2473
@@ -235,6 +240,7 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-02T07:07:40Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.4550,0.4499,pinnacle,161
 2026-12-02T07:07:40Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.5400,0.5349,pinnacle,105
 2026-12-02T07:07:40Z,45881,UFC Saudi Arabia,2026-12-05,Mahammadali Osmanli,Pavel Andrusca,0.4450,0.4436,pinnacle,1085
+2026-12-02T07:07:40Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5750,0.5663,median,662
 2026-12-02T09:32:40Z,45677,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Shara Magomedov,0.5950,0.5985,pinnacle,10655
 2026-12-02T09:32:40Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.5850,0.6099,pinnacle,48198
 2026-12-02T09:32:40Z,45872,UFC Saudi Arabia,2026-12-05,Islam Dulatov,Levan Chokheli,0.6050,0.5950,pinnacle,2473
@@ -244,6 +250,7 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-02T09:32:40Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.4550,0.4499,pinnacle,161
 2026-12-02T09:32:40Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.5400,0.5349,pinnacle,105
 2026-12-02T09:32:40Z,45881,UFC Saudi Arabia,2026-12-05,Mahammadali Osmanli,Pavel Andrusca,0.4450,0.4436,pinnacle,1085
+2026-12-02T09:32:40Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5750,0.5671,median,694
 2026-12-02T20:11:33Z,45677,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Shara Magomedov,0.5050,0.5652,pinnacle,123586
 2026-12-02T20:11:33Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.5950,0.5985,pinnacle,61466
 2026-12-02T20:11:33Z,45872,UFC Saudi Arabia,2026-12-05,Islam Dulatov,Levan Chokheli,0.5950,0.5950,pinnacle,2696
@@ -253,6 +260,8 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-02T20:11:33Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.4550,0.4524,pinnacle,279
 2026-12-02T20:11:33Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.5350,0.5323,pinnacle,330
 2026-12-02T20:11:33Z,45881,UFC Saudi Arabia,2026-12-05,Mahammadali Osmanli,Pavel Andrusca,0.4450,0.4436,pinnacle,2352
+2026-12-02T20:11:33Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5750,0.5671,median,818
+2026-12-02T20:11:33Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6450,0.6599,median,19
 2026-12-03T09:19:00Z,45677,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Shara Magomedov,0.5050,0.5590,pinnacle,169260
 2026-12-03T09:19:00Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.5950,0.5950,pinnacle,118922
 2026-12-03T09:19:00Z,45872,UFC Saudi Arabia,2026-12-05,Islam Dulatov,Levan Chokheli,0.5900,0.5869,pinnacle,2909
@@ -263,6 +272,9 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-03T09:19:00Z,45882,UFC Saudi Arabia,2026-12-05,Matthieu Duclos,Modestino Rodrigues,0.5350,0.5323,pinnacle,356
 2026-12-03T09:19:00Z,45881,UFC Saudi Arabia,2026-12-05,Mahammadali Osmanli,Pavel Andrusca,0.4450,0.4462,pinnacle,2554
 2026-12-03T09:19:00Z,46014,UFC Saudi Arabia,2026-12-05,Anvarbek Daniyalbekov,Robert Bryczek,0.6750,0.6773,pinnacle,18
+2026-12-03T09:19:00Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5750,0.5671,median,1527
+2026-12-03T09:19:00Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3850,0.3600,median,6440
+2026-12-03T09:19:00Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6600,0.6628,median,19
 2026-12-03T18:08:15Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.5950,0.5844,pinnacle,125173
 2026-12-03T18:08:15Z,45873,UFC Saudi Arabia,2026-12-05,Gabriel Santos,Luke Riley,0.4750,0.4729,pinnacle,6138
 2026-12-03T18:08:15Z,45872,UFC Saudi Arabia,2026-12-05,Islam Dulatov,Levan Chokheli,0.5850,0.5930,pinnacle,3216
@@ -273,6 +285,9 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-03T18:08:15Z,45881,UFC Saudi Arabia,2026-12-05,Mahammadali Osmanli,Pavel Andrusca,0.4450,0.4499,pinnacle,3111
 2026-12-03T18:08:15Z,46014,UFC Saudi Arabia,2026-12-05,Anvarbek Daniyalbekov,Robert Bryczek,0.7150,0.7146,pinnacle,118
 2026-12-03T18:08:15Z,45879,UFC Saudi Arabia,2026-12-05,Ivan Gnizditskiy,Uran Satybaldiev,0.4250,0.4337,pinnacle,4465
+2026-12-03T18:08:15Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5700,0.5686,median,1723
+2026-12-03T18:08:15Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3700,0.3633,median,6679
+2026-12-03T18:08:15Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6600,0.6628,median,19
 2026-12-03T18:08:15Z,46039,UFC 335,2026-12-13,Ethyn Ewing,Kyler Phillips,0.7000,0.7069,median,45
 2026-12-03T22:44:15Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.5850,0.5844,pinnacle,334300
 2026-12-03T22:44:15Z,45873,UFC Saudi Arabia,2026-12-05,Gabriel Santos,Luke Riley,0.4750,0.4729,pinnacle,6188
@@ -283,6 +298,9 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-03T22:44:15Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.4550,0.4588,pinnacle,408
 2026-12-03T22:44:15Z,45881,UFC Saudi Arabia,2026-12-05,Mahammadali Osmanli,Pavel Andrusca,0.4450,0.4499,pinnacle,3111
 2026-12-03T22:44:15Z,46014,UFC Saudi Arabia,2026-12-05,Anvarbek Daniyalbekov,Robert Bryczek,0.7150,0.7128,pinnacle,118
+2026-12-03T22:44:15Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5800,0.5686,median,2291
+2026-12-03T22:44:15Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3700,0.3633,median,6731
+2026-12-03T22:44:15Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6600,0.6444,median,19
 2026-12-03T22:44:15Z,46039,UFC 335,2026-12-13,Ethyn Ewing,Kyler Phillips,0.7000,0.7069,median,45
 2026-12-04T09:47:23Z,46054,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Roman Kopylov,0.6050,0.6158,pinnacle,3152
 2026-12-04T09:47:23Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.5850,0.5844,pinnacle,338347
@@ -294,6 +312,9 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-04T09:47:23Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.4550,0.4588,pinnacle,432
 2026-12-04T09:47:23Z,45881,UFC Saudi Arabia,2026-12-05,Mahammadali Osmanli,Pavel Andrusca,0.4450,0.4499,pinnacle,4268
 2026-12-04T09:47:23Z,46014,UFC Saudi Arabia,2026-12-05,Anvarbek Daniyalbekov,Robert Bryczek,0.7150,0.7119,pinnacle,129
+2026-12-04T09:47:23Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5650,0.5697,median,2545
+2026-12-04T09:47:23Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3750,0.3633,median,10201
+2026-12-04T09:47:23Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6600,0.6623,median,19
 2026-12-04T20:12:32Z,46054,UFC Saudi Arabia,2026-12-05,Israel Adesanya,Roman Kopylov,0.6050,0.6127,pinnacle,15365
 2026-12-04T20:12:32Z,45678,UFC Saudi Arabia,2026-12-05,Ian Machado Garry,Yaroslav Amosov,0.5750,0.5819,pinnacle,541387
 2026-12-04T20:12:32Z,45873,UFC Saudi Arabia,2026-12-05,Gabriel Santos,Luke Riley,0.4650,0.4679,pinnacle,41543
@@ -304,24 +325,45 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-04T20:12:32Z,45877,UFC Saudi Arabia,2026-12-05,Bruno Silva,Jafel Filho,0.4450,0.4464,pinnacle,668
 2026-12-04T20:12:32Z,45881,UFC Saudi Arabia,2026-12-05,Mahammadali Osmanli,Pavel Andrusca,0.4450,0.4564,pinnacle,5503
 2026-12-04T20:12:32Z,46014,UFC Saudi Arabia,2026-12-05,Anvarbek Daniyalbekov,Robert Bryczek,0.7050,0.7119,pinnacle,288
+2026-12-04T20:12:32Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5650,0.5697,median,2602
+2026-12-04T20:12:32Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3800,0.3633,median,10429
 2026-12-04T20:12:32Z,46056,UFC 335,2026-12-13,Junior Tafa,Quentin Pasley,0.1700,0.2515,median,44
+2026-12-04T20:12:32Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6600,0.6506,median,26
+2026-12-05T14:09:30Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5550,0.5699,median,2638
+2026-12-05T14:09:30Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3800,0.3633,median,10514
 2026-12-05T14:09:30Z,46056,UFC 335,2026-12-13,Junior Tafa,Quentin Pasley,0.1900,0.2481,median,49
+2026-12-05T14:09:30Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6600,0.6489,median,26
 2026-12-05T23:38:41Z,46055,UFC 335,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,0.4400,0.4373,median,410
+2026-12-05T23:38:41Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5750,0.5668,median,3847
+2026-12-05T23:38:41Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3650,0.3604,median,11231
+2026-12-05T23:38:41Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6600,0.6480,median,52
 2026-12-06T07:08:33Z,46070,UFC 335,2026-12-12,Chase Hooper,Chris Padilla,0.3350,0.3257,median,228
 2026-12-06T07:08:33Z,46055,UFC 335,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,0.3950,0.4177,median,509
+2026-12-06T07:08:33Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5800,0.5720,median,4020
+2026-12-06T07:08:33Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3800,0.3630,median,11520
+2026-12-06T07:08:33Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6600,0.6479,median,76
 2026-12-07T03:38:33Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.1300,0.1436,median,26
 2026-12-07T03:38:33Z,46070,UFC 335,2026-12-12,Chase Hooper,Chris Padilla,0.3100,0.3220,pinnacle,1336
 2026-12-07T03:38:33Z,46071,UFC 335,2026-12-12,Chris Gutierrez,Cody Haddon,0.2450,0.2560,pinnacle,47
 2026-12-07T03:38:33Z,46056,UFC 335,2026-12-12,Junior Tafa,Quentin Pasley,0.2550,0.2524,pinnacle,71
 2026-12-07T03:38:33Z,46055,UFC 335,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,0.4200,0.4264,pinnacle,2136
+2026-12-07T03:38:33Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5600,0.5725,pinnacle,5553
+2026-12-07T03:38:33Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3700,0.3747,pinnacle,12885
+2026-12-07T03:38:33Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6800,0.6780,pinnacle,883
 2026-12-07T08:07:10Z,46070,UFC 335,2026-12-12,Chase Hooper,Chris Padilla,0.3150,0.3220,pinnacle,1380
 2026-12-07T08:07:10Z,46071,UFC 335,2026-12-12,Chris Gutierrez,Cody Haddon,0.2450,0.2560,pinnacle,47
 2026-12-07T08:07:10Z,46056,UFC 335,2026-12-12,Junior Tafa,Quentin Pasley,0.2500,0.2433,pinnacle,71
 2026-12-07T08:07:10Z,46055,UFC 335,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,0.4200,0.4275,pinnacle,2177
+2026-12-07T08:07:10Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5650,0.5652,pinnacle,5558
+2026-12-07T08:07:10Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3650,0.3747,pinnacle,20140
+2026-12-07T08:07:10Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6800,0.6780,pinnacle,948
 2026-12-07T22:04:12Z,46070,UFC 335,2026-12-12,Chase Hooper,Chris Padilla,0.3900,0.3780,pinnacle,7481
 2026-12-07T22:04:12Z,46056,UFC 335,2026-12-12,Junior Tafa,Quentin Pasley,0.2500,0.2457,pinnacle,96
 2026-12-07T22:04:12Z,46071,UFC 335,2026-12-12,Chris Gutierrez,Cody Haddon,0.2400,0.2520,pinnacle,47
 2026-12-07T22:04:12Z,46055,UFC 335,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,0.4000,0.4060,pinnacle,3509
+2026-12-07T22:04:12Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5650,0.5797,pinnacle,9804
+2026-12-07T22:04:12Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3700,0.3780,pinnacle,25088
+2026-12-07T22:04:12Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6850,0.6773,pinnacle,1311
 2026-12-08T07:08:05Z,46110,UFC 335,2026-12-12,Jared Gordon,King Green,0.3350,0.3183,pinnacle,33
 2026-12-08T07:08:05Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.1250,0.1453,median,376
 2026-12-08T07:08:05Z,46070,UFC 335,2026-12-12,Chase Hooper,Chris Padilla,0.3850,0.3756,pinnacle,7764
@@ -329,6 +371,9 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-08T07:08:05Z,46071,UFC 335,2026-12-12,Chris Gutierrez,Cody Haddon,0.2400,0.2595,pinnacle,70
 2026-12-08T07:08:05Z,46055,UFC 335,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,0.3950,0.4050,pinnacle,4437
 2026-12-08T07:08:05Z,46068,UFC 335,2026-12-12,Nilson Rojas,Roque Conceicao,0.3350,0.3310,pinnacle,225
+2026-12-08T07:08:05Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5750,0.5652,pinnacle,10876
+2026-12-08T07:08:05Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3850,0.3780,pinnacle,26672
+2026-12-08T07:08:05Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6850,0.6773,pinnacle,1364
 2026-12-08T19:41:12Z,46110,UFC 335,2026-12-12,Jared Gordon,King Green,0.3150,0.3183,pinnacle,88
 2026-12-08T19:41:12Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.1250,0.1453,median,407
 2026-12-08T19:41:12Z,46070,UFC 335,2026-12-12,Chase Hooper,Chris Padilla,0.3850,0.3756,pinnacle,7936
@@ -337,6 +382,9 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-08T19:41:12Z,46055,UFC 335,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,0.4050,0.4050,pinnacle,5668
 2026-12-08T19:41:12Z,46109,UFC 335,2026-12-12,John Yannis,Malcolm Wellmaker,0.4100,0.3867,pinnacle,136
 2026-12-08T19:41:12Z,46068,UFC 335,2026-12-12,Nilson Rojas,Roque Conceicao,0.3450,0.3310,pinnacle,225
+2026-12-08T19:41:12Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5750,0.5652,pinnacle,15388
+2026-12-08T19:41:12Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3950,0.3780,pinnacle,29308
+2026-12-08T19:41:12Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6850,0.6773,pinnacle,2148
 2026-12-09T07:07:23Z,46110,UFC 335,2026-12-12,Jared Gordon,King Green,0.3250,0.3183,pinnacle,94
 2026-12-09T07:07:23Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.1150,0.1453,median,539
 2026-12-09T07:07:23Z,46070,UFC 335,2026-12-12,Chase Hooper,Chris Padilla,0.3850,0.3756,pinnacle,8089
@@ -345,6 +393,9 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-09T07:07:23Z,46055,UFC 335,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,0.4050,0.4050,pinnacle,5858
 2026-12-09T07:07:23Z,46109,UFC 335,2026-12-12,John Yannis,Malcolm Wellmaker,0.4100,0.3867,pinnacle,144
 2026-12-09T07:07:23Z,46069,UFC 335,2026-12-12,Angela Hill,Shanelle Dyer,0.3150,0.3205,pinnacle,1194
+2026-12-09T07:07:23Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5750,0.5652,pinnacle,15999
+2026-12-09T07:07:23Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3850,0.3780,pinnacle,31101
+2026-12-09T07:07:23Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6850,0.6773,pinnacle,2351
 2026-12-09T22:37:01Z,46110,UFC 335,2026-12-12,Jared Gordon,King Green,0.3200,0.3250,pinnacle,6276
 2026-12-09T22:37:01Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.1000,0.1003,pinnacle,2365
 2026-12-09T22:37:01Z,46070,UFC 335,2026-12-12,Chase Hooper,Chris Padilla,0.3850,0.3738,pinnacle,13989
@@ -353,6 +404,9 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-09T22:37:01Z,46055,UFC 335,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,0.4150,0.4015,pinnacle,7361
 2026-12-09T22:37:01Z,46109,UFC 335,2026-12-12,John Yannis,Malcolm Wellmaker,0.4150,0.4050,pinnacle,1291
 2026-12-09T22:37:01Z,46069,UFC 335,2026-12-12,Angela Hill,Shanelle Dyer,0.3050,0.2959,pinnacle,1974
+2026-12-09T22:37:01Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5750,0.5674,pinnacle,17578
+2026-12-09T22:37:01Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3850,0.3857,pinnacle,41466
+2026-12-09T22:37:01Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6900,0.6817,pinnacle,3156
 2026-12-10T18:15:46Z,46110,UFC 335,2026-12-12,Jared Gordon,King Green,0.3250,0.3250,pinnacle,6511
 2026-12-10T18:15:46Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.0950,0.1061,pinnacle,5889
 2026-12-10T18:15:46Z,46070,UFC 335,2026-12-12,Chase Hooper,Chris Padilla,0.3650,0.3714,pinnacle,14183
@@ -361,6 +415,9 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-10T18:15:46Z,46055,UFC 335,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,0.4000,0.4025,pinnacle,7462
 2026-12-10T18:15:46Z,46109,UFC 335,2026-12-12,John Yannis,Malcolm Wellmaker,0.4050,0.4015,pinnacle,1344
 2026-12-10T18:15:46Z,46069,UFC 335,2026-12-12,Angela Hill,Shanelle Dyer,0.2850,0.2959,pinnacle,10851
+2026-12-10T18:15:46Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5850,0.5736,pinnacle,22325
+2026-12-10T18:15:46Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3750,0.3877,pinnacle,67165
+2026-12-10T18:15:46Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6850,0.6817,pinnacle,3545
 2026-12-10T19:12:33Z,46110,UFC 335,2026-12-12,Jared Gordon,King Green,0.3250,0.3318,pinnacle,6535
 2026-12-10T19:12:33Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.0950,0.1061,pinnacle,6370
 2026-12-10T19:12:33Z,46070,UFC 335,2026-12-12,Chase Hooper,Chris Padilla,0.3650,0.3714,pinnacle,14183
@@ -369,6 +426,9 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-10T19:12:33Z,46055,UFC 335,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,0.4000,0.4025,pinnacle,7462
 2026-12-10T19:12:33Z,46109,UFC 335,2026-12-12,John Yannis,Malcolm Wellmaker,0.4050,0.4167,pinnacle,1344
 2026-12-10T19:12:33Z,46069,UFC 335,2026-12-12,Angela Hill,Shanelle Dyer,0.2850,0.2959,pinnacle,10883
+2026-12-10T19:12:33Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5850,0.5736,pinnacle,22399
+2026-12-10T19:12:33Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3750,0.3877,pinnacle,67543
+2026-12-10T19:12:33Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6850,0.6817,pinnacle,3577
 2026-12-10T21:16:59Z,46110,UFC 335,2026-12-12,Jared Gordon,King Green,0.3250,0.3318,pinnacle,7669
 2026-12-10T21:16:59Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.0950,0.1061,pinnacle,6926
 2026-12-10T21:16:59Z,46070,UFC 335,2026-12-12,Chase Hooper,Chris Padilla,0.3650,0.3714,pinnacle,15089
@@ -377,6 +437,9 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-10T21:16:59Z,46055,UFC 335,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,0.4050,0.4025,pinnacle,8573
 2026-12-10T21:16:59Z,46109,UFC 335,2026-12-12,John Yannis,Malcolm Wellmaker,0.4050,0.4095,pinnacle,11490
 2026-12-10T21:16:59Z,46069,UFC 335,2026-12-12,Angela Hill,Shanelle Dyer,0.2850,0.2965,pinnacle,18666
+2026-12-10T21:16:59Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5850,0.5736,pinnacle,23676
+2026-12-10T21:16:59Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3750,0.3877,pinnacle,71843
+2026-12-10T21:16:59Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6950,0.6817,pinnacle,4007
 2026-12-11T06:11:53Z,46110,UFC 335,2026-12-12,Jared Gordon,King Green,0.3250,0.3318,pinnacle,7915
 2026-12-11T06:11:53Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.1000,0.1061,pinnacle,7583
 2026-12-11T06:11:53Z,46070,UFC 335,2026-12-12,Chase Hooper,Chris Padilla,0.3650,0.3705,pinnacle,15186
@@ -385,6 +448,9 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-11T06:11:53Z,46055,UFC 335,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,0.4050,0.4025,pinnacle,8705
 2026-12-11T06:11:53Z,46109,UFC 335,2026-12-12,John Yannis,Malcolm Wellmaker,0.4050,0.4060,pinnacle,12097
 2026-12-11T06:11:53Z,46069,UFC 335,2026-12-12,Angela Hill,Shanelle Dyer,0.2850,0.2965,pinnacle,18911
+2026-12-11T06:11:53Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5850,0.5736,pinnacle,26126
+2026-12-11T06:11:53Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3750,0.3877,pinnacle,73572
+2026-12-11T06:11:53Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6950,0.6817,pinnacle,4962
 2026-12-11T09:20:45Z,46110,UFC 335,2026-12-12,Jared Gordon,King Green,0.3250,0.3318,pinnacle,7925
 2026-12-11T09:20:45Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.1000,0.1061,pinnacle,7635
 2026-12-11T09:20:45Z,46070,UFC 335,2026-12-12,Chase Hooper,Chris Padilla,0.3650,0.3705,pinnacle,15261
@@ -393,6 +459,9 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-11T09:20:45Z,46055,UFC 335,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,0.4050,0.4025,pinnacle,8744
 2026-12-11T09:20:45Z,46109,UFC 335,2026-12-12,John Yannis,Malcolm Wellmaker,0.4050,0.4060,pinnacle,12133
 2026-12-11T09:20:45Z,46069,UFC 335,2026-12-12,Angela Hill,Shanelle Dyer,0.2850,0.2965,pinnacle,19280
+2026-12-11T09:20:45Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5850,0.5736,pinnacle,26585
+2026-12-11T09:20:45Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3750,0.3877,pinnacle,73971
+2026-12-11T09:20:45Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6950,0.6817,pinnacle,5006
 2026-12-11T20:17:27Z,46110,UFC 335,2026-12-12,Jared Gordon,King Green,0.3250,0.3295,pinnacle,8600
 2026-12-11T20:17:27Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.1100,0.1061,pinnacle,8917
 2026-12-11T20:17:27Z,46070,UFC 335,2026-12-12,Chase Hooper,Chris Padilla,0.3750,0.3711,pinnacle,19996
@@ -401,3 +470,18 @@ seen_at,mu_id,event,event_date,fighter_a,fighter_b,poly_p_a,book_p_a,book_src,po
 2026-12-11T20:17:27Z,46055,UFC 335,2026-12-12,Jacqueline Cavalcanti,Michelle Montague,0.4050,0.4030,pinnacle,9262
 2026-12-11T20:17:27Z,46109,UFC 335,2026-12-12,John Yannis,Malcolm Wellmaker,0.3950,0.4040,pinnacle,14714
 2026-12-11T20:17:27Z,46069,UFC 335,2026-12-12,Angela Hill,Shanelle Dyer,0.2850,0.2953,pinnacle,24578
+2026-12-11T20:17:27Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5900,0.5736,pinnacle,31774
+2026-12-11T20:17:27Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3750,0.3877,pinnacle,79964
+2026-12-11T20:17:27Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6850,0.6817,pinnacle,6256
+2026-12-12T07:09:08Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5850,0.5758,pinnacle,53960
+2026-12-12T07:09:08Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3750,0.3882,pinnacle,108967
+2026-12-12T07:09:08Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6850,0.6809,pinnacle,7328
+2026-12-12T09:40:22Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5850,0.5758,pinnacle,55003
+2026-12-12T09:40:22Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3850,0.3882,pinnacle,111573
+2026-12-12T09:40:22Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6850,0.6809,pinnacle,9715
+2026-12-12T10:37:08Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5850,0.5758,pinnacle,55563
+2026-12-12T10:37:08Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3850,0.3882,pinnacle,112039
+2026-12-12T10:37:08Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6850,0.6809,pinnacle,10083
+2026-12-12T23:21:37Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.5850,0.5906,pinnacle,198252
+2026-12-12T23:21:37Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.3850,0.3893,pinnacle,187762
+2026-12-12T23:21:37Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.6950,0.6894,pinnacle,36756
