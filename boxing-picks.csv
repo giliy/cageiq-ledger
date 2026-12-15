@@ -196,3 +196,7 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-13T23:11:27Z,ca7777125867ff2fdf31e4aefdf6c8d7,2026-12-20T01:05:00Z,Delante Johnson,Julio Luna Avila,0.960311,box-blend-v1,0.894581,pinnacle
 2026-12-13T23:11:27Z,4453fea37e575796ab833b75f4c17a39,2026-12-20T03:00:00Z,Abel Ramos,Brian Norman Jr,0.060307,box-blend-v1,0.141593,pinnacle
 2026-12-13T23:11:27Z,4d1792b1827c82c24c4f786a9115cf93,2026-12-20T04:00:00Z,Devin Haney,Liam Paro,0.901301,box-blend-v1,0.901395,pinnacle
+2026-12-15T05:30:45Z,b417c9e0f48ea6e5de3957cf9f44daac,2026-12-19T21:00:00Z,Lewis Crocker,Owen Cooper,0.850954,box-blend-v1,0.833333,pinnacle
+2026-12-15T05:30:45Z,98d4d39d24bb5922ea4f2534111d4c8f,2026-12-19T22:00:00Z,Anthony Cacace,Nick Ball,0.625395,box-blend-v1,0.606965,pinnacle
+2026-12-15T05:30:45Z,b9f92763c9ba2ddd9404c647fb25513c,2026-12-24T19:00:00Z,Cédric Doumbé,Jake Paul,0.299904,box-blend-v1,0.291845,pinnacle
+2026-12-15T05:30:45Z,8e2c8bc9dbc6a4f3e541613cd8826d09,2026-12-24T22:00:00Z,Chantelle Cameron,Mikaela Mayer,0.713959,box-blend-v1,0.683973,pinnacle
