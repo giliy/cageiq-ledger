@@ -203,3 +203,5 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-15T15:19:24Z,e460f741f31840e1c165fe21271207af,2026-12-24T14:00:00Z,Brook Sibrian,Yokasta Valle,0.119321,box-blend-v1,0.184339,median
 2026-12-15T15:19:24Z,0c7a5849bfa03ae08969dbfa2891de78,2026-12-24T14:00:00Z,Mizuki Hiruta,Stephanie Silva,0.961600,box-blend-v1,0.908265,median
 2026-12-15T15:19:24Z,ed773ca48cdaf5eb9fbc569c4e2ed647,2026-12-24T16:00:00Z,Melinda Watpool,Tammara Thibeault,0.102423,box-blend-v1,0.111349,median
+2026-12-16T03:12:06Z,cf7260b1436326cc90f35d62a4534fb6,2026-12-20T14:00:00Z,Jarrell Miller,Tony Yoka,0.642227,box-blend-v1,0.695364,pinnacle
+2026-12-16T03:12:06Z,8e2c8bc9dbc6a4f3e541613cd8826d09,2026-12-24T22:00:00Z,Chantelle Cameron,Mikaela Mayer,0.692116,box-blend-v1,0.661215,pinnacle
