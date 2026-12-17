@@ -36,3 +36,7 @@ created_at,bout_id,fight_date,promotion,sport,event,fighter_a,fighter_b,p_a,mode
 2026-12-08T19:44:06Z,bfo-46117,2026-12-19,ksw,mma,XTB KSW 124: Pawlak vs. Kuberski,Kacper Sochacki,Aleksander Winiarski,0.458848,promo-blend-v1,0.456902,1
 2026-12-10T18:19:26Z,bfo-46115,2026-12-19,ksw,mma,XTB KSW 124: Pawlak vs. Kuberski,Daniel Tărchilă,Michał Domin,0.674106,promo-blend-v1,0.662651,1
 2026-12-11T09:23:57Z,bfo-46111,2026-12-19,ksw,mma,XTB KSW 124: Pawlak vs. Kuberski,Patryk Kaczmarczyk,Josef Štummer,0.738219,promo-blend-v1,0.725610,1
+2026-12-17T18:15:45Z,bfo-46222,2026-12-19,pfl,mma,PFL Lyon: Lapilus vs. McKee,Taylor Lapilus,Mitchell McKee,0.745874,promo-blend-v1,0.718310,5
+2026-12-17T18:15:45Z,bfo-46111,2026-12-19,ksw,mma,XTB KSW 124: Pawlak vs. Kuberski,Patryk Kaczmarczyk,Josef Štummer,0.754118,promo-blend-v1,0.741139,2
+2026-12-17T18:15:45Z,bfo-46112,2026-12-19,ksw,mma,XTB KSW 124: Pawlak vs. Kuberski,Štefan Vojčák,Artur Szpilka,0.701680,promo-blend-v1,0.697931,2
+2026-12-17T18:15:45Z,bfo-46118,2026-12-19,ksw,mma,XTB KSW 124: Pawlak vs. Kuberski,Adam Soldaev,Hugo Deux,0.675392,promo-blend-v1,0.662075,2
