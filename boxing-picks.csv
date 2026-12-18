@@ -208,3 +208,6 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-16T07:14:45Z,98d4d39d24bb5922ea4f2534111d4c8f,2026-12-19T22:00:00Z,Anthony Cacace,Nick Ball,0.612919,box-blend-v1,0.594458,pinnacle
 2026-12-16T17:01:33Z,cf7260b1436326cc90f35d62a4534fb6,2026-12-20T14:00:00Z,Jarrell Miller,Tony Yoka,0.672030,box-blend-v1,0.722338,pinnacle
 2026-12-16T17:34:04Z,b9f92763c9ba2ddd9404c647fb25513c,2026-12-24T19:00:00Z,Cédric Doumbé,Jake Paul,0.234319,box-blend-v1,0.293737,pinnacle
+2026-12-18T20:15:40Z,b417c9e0f48ea6e5de3957cf9f44daac,2026-12-19T21:00:00Z,Lewis Crocker,Owen Cooper,0.816311,box-blend-v1,0.793162,pinnacle
+2026-12-18T20:15:40Z,0c7a5849bfa03ae08969dbfa2891de78,2026-12-24T14:00:00Z,Mizuki Hiruta,Stephanie Silva,0.949579,box-blend-v1,0.882677,median
+2026-12-18T20:15:40Z,8e2c8bc9dbc6a4f3e541613cd8826d09,2026-12-24T22:00:00Z,Chantelle Cameron,Mikaela Mayer,0.657000,box-blend-v1,0.622549,pinnacle

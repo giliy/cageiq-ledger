@@ -40,3 +40,8 @@ created_at,bout_id,fight_date,promotion,sport,event,fighter_a,fighter_b,p_a,mode
 2026-12-17T18:15:45Z,bfo-46111,2026-12-19,ksw,mma,XTB KSW 124: Pawlak vs. Kuberski,Patryk Kaczmarczyk,Josef Štummer,0.754118,promo-blend-v1,0.741139,2
 2026-12-17T18:15:45Z,bfo-46112,2026-12-19,ksw,mma,XTB KSW 124: Pawlak vs. Kuberski,Štefan Vojčák,Artur Szpilka,0.701680,promo-blend-v1,0.697931,2
 2026-12-17T18:15:45Z,bfo-46118,2026-12-19,ksw,mma,XTB KSW 124: Pawlak vs. Kuberski,Adam Soldaev,Hugo Deux,0.675392,promo-blend-v1,0.662075,2
+2026-12-18T20:15:55Z,bfo-46222,2026-12-19,pfl,mma,PFL Lyon: Lapilus vs. McKee,Taylor Lapilus,Mitchell McKee,0.696535,promo-blend-v1,0.669007,5
+2026-12-18T20:15:55Z,bfo-46223,2026-12-19,pfl,mma,PFL Lyon: Lapilus vs. McKee,Bryan Battle,Boris Mbarga Atangana,0.350979,promo-blend-v1,0.349778,5
+2026-12-18T20:15:55Z,bfo-46225,2026-12-19,pfl,mma,PFL Lyon: Lapilus vs. McKee,Oualy Tandia,Alex Lohoré,0.689938,promo-blend-v1,0.662651,5
+2026-12-18T20:15:55Z,bfo-46118,2026-12-19,ksw,mma,XTB KSW 124: Pawlak vs. Kuberski,Adam Soldaev,Hugo Deux,0.658165,promo-blend-v1,0.645487,1
+2026-12-18T20:15:55Z,bfo-46115,2026-12-19,ksw,mma,XTB KSW 124: Pawlak vs. Kuberski,Daniel Tărchilă,Michał Domin,0.703323,promo-blend-v1,0.690814,2
