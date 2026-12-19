@@ -249,6 +249,7 @@ created_at,mu_id,event,event_date,fighter_a,fighter_b,p_a,model,market_p_a,marke
 2026-12-12T07:05:35Z,46056,UFC 335,2026-12-12,Junior Tafa,Quentin Pasley,0.413376,blend-v5,0.251953,pinnacle
 2026-12-12T09:34:27Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.257289,blend-v5,0.110101,pinnacle
 2026-12-12T23:14:04Z,46040,UFC 335,2026-12-12,Chris Ewert,Damian Pinas,0.206678,blend-v5,0.125850,pinnacle
+2026-12-13T22:58:48Z,43248,UFC,2027-02-21,Nassourdine Imavov,Sean Strickland,0.560009,blend-v5,0.457364,median
 2026-12-13T22:58:48Z,45180,UFC 335,2026-12-13,Charles Oliveira,Diego Lopes,0.351050,blend-v5,0.583127,pinnacle
 2026-12-13T22:58:48Z,45181,UFC 335,2026-12-13,Alex Pereira,Sergei Pavlovich,0.502235,blend-v5,0.404412,pinnacle
 2026-12-13T22:58:48Z,46038,UFC 335,2026-12-13,Brandon Moreno,Charles Johnson,0.746409,blend-v5,0.689427,pinnacle
