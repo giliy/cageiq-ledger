@@ -212,3 +212,7 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-18T20:15:40Z,0c7a5849bfa03ae08969dbfa2891de78,2026-12-24T14:00:00Z,Mizuki Hiruta,Stephanie Silva,0.949579,box-blend-v1,0.882677,median
 2026-12-18T20:15:40Z,8e2c8bc9dbc6a4f3e541613cd8826d09,2026-12-24T22:00:00Z,Chantelle Cameron,Mikaela Mayer,0.657000,box-blend-v1,0.622549,pinnacle
 2026-12-19T07:43:52Z,4453fea37e575796ab833b75f4c17a39,2026-12-20T03:00:00Z,Abel Ramos,Brian Norman Jr,0.075721,box-blend-v1,0.175227,pinnacle
+2026-12-20T07:12:39Z,0c7a5849bfa03ae08969dbfa2891de78,2026-12-24T14:00:00Z,Mizuki Hiruta,Stephanie Silva,0.961406,box-blend-v1,0.908265,median
+2026-12-20T07:12:39Z,ed773ca48cdaf5eb9fbc569c4e2ed647,2026-12-24T16:00:00Z,Melinda Watpool,Tammara Thibeault,0.090881,box-blend-v1,0.099057,median
+2026-12-20T07:12:39Z,b9f92763c9ba2ddd9404c647fb25513c,2026-12-24T19:00:00Z,Cédric Doumbé,Jake Paul,0.260101,box-blend-v1,0.322727,pinnacle
+2026-12-20T07:12:39Z,8e2c8bc9dbc6a4f3e541613cd8826d09,2026-12-24T22:00:00Z,Chantelle Cameron,Mikaela Mayer,0.693535,box-blend-v1,0.660422,pinnacle
