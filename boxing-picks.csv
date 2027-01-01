@@ -226,3 +226,6 @@ created_at,event_id,fight_date,boxer_a,boxer_b,p_a,model,market_p_a,market_src
 2026-12-23T07:10:08Z,8e2c8bc9dbc6a4f3e541613cd8826d09,2026-12-24T19:00:00Z,Chantelle Cameron,Mikaela Mayer,0.679064,box-blend-v1,0.645238,pinnacle
 2026-12-25T20:10:31Z,ee667837ffbc78895e0568db3850534d,2027-01-23T21:00:00Z,Jacob Bank,Zhanibek Alimkhanuly,0.423315,box-blend-v1,0.406091,median
 2026-12-30T07:10:36Z,38a11bcac1ab50301c6b34971b4e0c73,2026-12-31T05:00:00Z,Erick Rosa,Masataka Taniguchi,0.225677,box-blend-v1,0.236842,pinnacle
+2027-01-01T20:10:30Z,27ab9c602edfd8a564daa965e1de6259,2027-01-30T22:00:00Z,Albert Gonzalez,Sebastian Hernandez,0.733185,box-blend-v1,0.768397,median
+2027-01-01T20:10:30Z,59c2029ee488933946e91c2954a2ee25,2027-01-30T22:00:00Z,Arthur Biyarslanov,Lindolfo Delgado,0.642870,box-blend-v1,0.623410,median
+2027-01-01T20:10:30Z,61fdab6f41485e1ee40febef96aa9b9b,2027-01-30T23:30:00Z,Daniel Dubois,Joseph Parker,0.763494,box-blend-v1,0.743802,median
